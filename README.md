@@ -1,37 +1,17 @@
-<!-- Баннер сверху (можешь заменить ссылку на свою картинку) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Привет,%20я%20Laizo!&fontSize=50" width="100%" />
-</div>
 
-<!-- Блок с основной инфой -->
-<h3 align="center">Разработчик и просто хороший человек</h3>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Привет! Я ʟᴀɪᴢᴏʏᴛ"></picture>
 
-<p align="center">
-  <a href="https://t.me/твой_тг"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="mailto:твой_емайл@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
-  <img src="https://img.shields.io/badge/Location-Russia,%20Moscow-blue?style=for-the-badge" alt="Location">
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-l-dark.svg"><img src="assets/social-l-light.svg" width="16.126%" alt=""></picture><a href="https://t.me/laizo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="18.122%" alt="telegram"></picture></a><a href="https://www.tiktok.com/@.laizoyt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="15.488%" alt="tiktok"></picture></a><a href="https://www.youtube.com/@LaizoYT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="17.583%" alt="youtube"></picture></a><a href="https://discord.com/users/1171122140754481172"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-4-dark.svg"><img src="assets/social-4-light.svg" width="16.552%" alt="discord"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-r-dark.svg"><img src="assets/social-r-light.svg" width="16.126%" alt=""></picture>
 
-<!-- Блок "Обо мне" -->
-### 👨‍💻 Обо мне
-- 🔭 Сейчас работаю над: **Крутыми проектами**
-- 🌱 Изучаю: **Reverse Engineering, Python, C++**
-- 💬 Спроси меня о: **Коде, взломе, играх**
-- ⚡ Факт: **Люблю Material Design и темные темы**
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
-<!-- Блок со скиллами -->
-### 🛠 Мой стек
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="Обо мне:"></picture>
 
-<!-- Блок со статистикой -->
-### 📈 Моя статистика
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ТВОЙ_НИК&show_icons=true&theme=radical&hide_border=true" alt="Stats" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ТВОЙ_НИК&layout=compact&theme=radical&hide_border=true" alt="Langs" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Технические знания:"></picture>
+
+<a href="https://github.com/LaizoYT/laizoyt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-laizoyt-dark.svg"><img src="assets/project-laizoyt-light.svg" width="49%" alt="laizoyt"></picture></a>
+
+<a href="https://metawka.github.io/expressive-profile/?from=LaizoYT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+
 </div>
