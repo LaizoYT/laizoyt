@@ -10,6 +10,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Технические знания:"></picture>
 
-<a href="https://github.com/LaizoYT/laizoyt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-laizoyt-dark.svg"><img src="assets/project-laizoyt-light.svg" width="49%" alt="laizoyt"></picture></a>
+<a href="https://metawka.github.io/expressive-profile/?from=LaizoYT"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
 </div>
